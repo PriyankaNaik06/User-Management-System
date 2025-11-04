@@ -1,0 +1,20 @@
+# Node / React
+node_modules/
+dist/
+.vite/
+.env
+npm-debug.log
+yarn-error.log
+
+# Java / Maven
+target/
+*.class
+*.jar
+
+# IntelliJ / VSCode
+.idea/
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
